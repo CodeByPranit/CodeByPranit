@@ -2,33 +2,35 @@ name: Update profile city and fish
 
 on:
   schedule:
-    - cron: "30 0 * * *" # every day at 00:30 UTC
+    - cron: '30 18 * * *'
   workflow_dispatch:
-  push:
-    paths: [".github/workflows/profile.yml", "scripts/**"]
+
+permissions:
+  contents: write
 
 jobs:
-  build:
+  update:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
-      - uses: actions/checkout@v6
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: 3D city with stats
-        run: python3 scripts/city.py ${{ github.repository_owner }} profile/city-3d.svg --accent "#22d3ee"
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
 
-      - name: Fish tank on the contribution graph
-        run: python3 scripts/fish.py ${{ github.repository_owner }} profile/fish.svg --accent "#22d3ee"
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Commit
+      - name: Regenerate profile panels
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git commit -m "Update profile city and fish" || exit 0
-          git push
+          if [ -f scripts/city_3d.py ]; then python scripts/city_3d.py CodeByPranit profile/city-3d.svg --accent '#22d3ee' || true; fi
+          if [ -f scripts/fish.py ]; then python scripts/fish.py CodeByPranit profile/fish.svg --accent '#22d3ee' || true; fi
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if ! git diff --staged --quiet; then
+            git commit -m 'Daily update for alive GitHub profile'
+            git push
+          fi
