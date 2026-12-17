@@ -22,8 +22,8 @@ jobs:
 
       - name: Regenerate profile panels
         run: |
-          if [ -f scripts/city_3d.py ]; then python scripts/city_3d.py CodeByPranit profile/city-3d.svg --accent '#22d3ee' || true; fi
-          if [ -f scripts/fish.py ]; then python scripts/fish.py CodeByPranit profile/fish.svg --accent '#22d3ee' || true; fi
+          if [ -f scripts/city.py ]; then python scripts/city.py CodeByPranit profile/city-3d.svg --accent '#22d3ee'; fi
+          if [ -f scripts/fish.py ]; then python scripts/fish.py CodeByPranit profile/fish.svg --accent '#22d3ee'; fi
 
       - name: Commit and push if changed
         run: |
