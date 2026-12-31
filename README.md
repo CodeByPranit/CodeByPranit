@@ -13,7 +13,7 @@
 </p>
 
 <details>
-<summary>Text edition and live contribution archives</summary>
+<summary>Text edition</summary>
 
 ## Pranit Jagtap
 
@@ -26,7 +26,5 @@ B.Tech CSE (Cyber Security), Sanjivani University, 2027. I build secure applicat
 
 **Technologies:** Python, JavaScript, React, HTML, CSS, Bootstrap, PHP, Java, C++, Git, GitHub, Wireshark, Nmap, Burp Suite, AWS, Azure, GCP, scikit-learn.
 
-<p align="center"><img src="profile/city-3d.svg" width="100%" alt="Live contribution city"></p>
-<p align="center"><img src="profile/fish.svg" width="100%" alt="Live contribution fish tank"></p>
 
 </details>
