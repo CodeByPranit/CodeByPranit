@@ -25,10 +25,19 @@ def update_daily(data, root=None, today=None):
     if any(day not in days for day in window):
         raise ValueError("Incomplete seven-day GitHub calendar")
     total = sum(days[day] for day in window)
+    rolling_total = data["total"]
+    active_days = sum(count > 0 for count in days.values())
+    inactive_days = len(days) - active_days
+    if not isinstance(rolling_total, int) or not isinstance(active_days, int) or rolling_total < 0 or active_days < 0:
+        raise ValueError("Invalid contribution totals")
     values = {
         "daily-count": f"{days[latest]:,}",
         "daily-date": latest.strftime("%d %b %Y"),
         "weekly-count": f"{total:,} in the last 7 days",
+        "total-count": f"{rolling_total:,}",
+        "active-days": f"{active_days:,}",
+        "inactive-days": f"{inactive_days:,}",
+        "calendar-days": f"GitHub calendar · {len(days):,} days",
     }
     readme = root / "README.md"
     md = readme.read_text(encoding="utf-8")
