@@ -13,5 +13,5 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/current-focus-portrait-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/current-focus-portrait-light.svg"><img src="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/current-focus-portrait-light.svg" width="100%" alt="Currently Working On: explainable AI research, defensive cybersecurity and open to internships and entry-level cybersecurity and software roles."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/current-focus-animated-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/current-focus-animated-light.svg"><img src="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/current-focus-animated-light.svg" width="100%" alt="Currently Working On: explainable AI research, defensive cybersecurity and open to internships and entry-level cybersecurity and software roles."></picture>
 </p>
