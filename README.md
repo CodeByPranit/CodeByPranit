@@ -15,3 +15,7 @@
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/current-focus-animated-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/current-focus-animated-light.svg"><img src="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/current-focus-animated-light.svg" width="100%" alt="Currently Working On: explainable AI research, defensive cybersecurity and open to internships and entry-level cybersecurity and software roles."></picture>
 </p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/engineering-notebook-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/engineering-notebook-light.svg"><img src="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/engineering-notebook-light.svg" width="100%" alt="The Engineering Notebook: model explanations support analyst review; fast in-memory reads separate from durable PostgreSQL records; separate administration from clients and verify security claims through testing."></picture>
+</p>
