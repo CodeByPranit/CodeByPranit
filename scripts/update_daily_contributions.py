@@ -7,6 +7,7 @@ ASSET = re.compile(r"assets/editorial/(chronicle-clean-blue-v\d+-(light|dark)\.s
 
 def update_daily(data, root=None, today=None):
     root = Path(root) if root is not None else Path(__file__).resolve().parents[1]
+    edition_date = today or dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date()
     today = today or dt.datetime.now(dt.timezone.utc).date()
     days = {}
     for week in data["weeks"]:
@@ -31,6 +32,8 @@ def update_daily(data, root=None, today=None):
     if not isinstance(rolling_total, int) or not isinstance(active_days, int) or rolling_total < 0 or active_days < 0:
         raise ValueError("Invalid contribution totals")
     values = {
+        "edition-day": edition_date.strftime("%A").upper(),
+        "edition-date": edition_date.strftime("%d %B %Y").upper(),
         "daily-count": f"{days[latest]:,}",
         "daily-date": latest.strftime("%d %b %Y"),
         "weekly-count": f"{total:,} in the last 7 days",
