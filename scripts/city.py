@@ -249,6 +249,10 @@ if __name__ == "__main__":
     if not token:
         raise SystemExit("Set GITHUB_TOKEN")
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
+    data = fetch(login, token)
     with open(out, "w") as f:
-        f.write(render(fetch(login, token)))
+        f.write(render(data))
+    if login == "CodeByPranit":
+        from update_daily_contributions import update_daily
+        update_daily(data)
     print(f"wrote {out}")
