@@ -19,3 +19,13 @@
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/engineering-notebook-clean-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/engineering-notebook-clean-light.svg"><img src="https://raw.githubusercontent.com/CodeByPranit/CodeByPranit/main/assets/editorial/engineering-notebook-clean-light.svg" width="100%" alt="The Engineering Notebook: model explanations support analyst review; fast in-memory reads separate from durable PostgreSQL records; separate administration from clients and verify security claims through testing."></picture>
 </p>
+
+---
+
+## Pranit Jagtap | CodeByPranit
+
+I am a Computer Science and Engineering (Cyber Security) student at Sanjivani University, interested in defensive cybersecurity, secure software development, explainable AI and frontend development. This GitHub profile is my portfolio of academic and personal software projects.
+
+**Featured projects:** [PENZO (malware detection research)](https://github.com/CodeByPranit/Malware-detection) • [Suraksha Vaarta (secure communication)](https://github.com/CodeByPranit/Secured_Close_group_communication_Platform) • [Harshal Collection (e-commerce)](https://github.com/CodeByPranit/harshal_collection) • [Lexvio (story platform)](https://github.com/CodeByPranit/Lexvio).
+
+[GitHub: CodeByPranit](https://github.com/CodeByPranit) · [LinkedIn: Pranit Jagtap](https://linkedin.com/in/pranit-jagtap)
